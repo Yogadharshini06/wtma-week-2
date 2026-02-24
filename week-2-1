@@ -1,0 +1,152 @@
+PROGRAM-1
+
+A) Inline CSS Example
+File: inline.html
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Inline CSS Example</title>
+</head>
+<body>
+ <h1 style="color: blue; text-align: center;">WTMA Inline CSS</h1>
+ <p style="font-size: 18px; color: green;">
+ This paragraph is styled using Inline CSS.
+ </p>
+ <button style="background: orange; padding: 10px; border: none;">
+ Click Me
+ </button>
+</body>
+</html>
+
+ B) Internal CSS Example
+File: internal.html
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Internal CSS Example</title>
+ <style>
+ body {
+ font-family: Arial;
+ background-color: #f4f4f4;
+ }
+ h1 {
+ color: darkred;
+ text-align: center;
+ }
+ p {
+ font-size: 18px;
+ color: navy;
+ margin: 20px;
+ }
+ button {
+ background-color: green;
+ color: white;
+ padding: 10px 15px;
+ border: none;
+ border-radius: 5px;
+ }
+ </style>
+</head>
+<body>
+ <h1>WTMA Internal CSS</h1>
+ <p>This content is styled using Internal CSS.</p>
+ <button>Submit</button>
+</body>
+</html>
+
+C) External CSS Example
+File 1: external.html
+<!DOCTYPE html>
+<html>
+<head>
+ <title>External CSS Example</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <h1>WTMA External CSS</h1>
+ <p>This page uses External CSS file.</p>
+ <button>Login</button>
+</body>
+</html>
+File 2: style.css
+body {
+ font-family: Verdana;
+ background-color: #e8f0ff;
+}
+h1 {
+ color: purple;
+ text-align: center;
+ margin-top: 30px;
+}
+p {
+ font-size: 18px;
+ color: #333;
+ margin: 20px;
+}
+button {
+ background-color: #ff0066;
+ color: white;
+ padding: 10px 20px;
+ border: none;
+ border-radius: 6px;
+}
+
+PROGRAM-2
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record</title>
+    <style>
+        /* Keyframe Animation Definition */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        body {
+            background-color: #f4f7f6;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 50px;
+        }
+        .record-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            animation: fadeIn 1.5s ease-out; /* Applying the animation */
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="record-card">
+    <h2 style="text-align: center; color: #007bff;">Student Record</h2>
+    <table>
+        <tr><th>Field</th><th>Details</th></tr>
+        <tr><td>Student Name</td><td>Rahul Sharma</td></tr>
+        <tr><td>Roll Number</td><td>CS101</td></tr>
+        <tr><td>Course</td><td>B.Tech CSE</td></tr>
+        <tr><td>Semester</td><td>4</td></tr>
+        <tr><td>Email</td><td>rahul@gmail.com</td></tr>
+        <tr><td>Phone</td><td>9876543210</td></tr>
+    </table>
+</div>
+
+</body>
+</html>
+
+
